@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Harsh Empire</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700;800&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="corner tl"></div>
+    <div class="corner tr"></div>
+    <div class="corner bl"></div>
+    <div class="corner br"></div>
+
+    <div class="hero-inner">
+
+      <div class="hero-top">
+        <!-- LEFT: text content -->
+        <div class="hero-text">
+          <div class="rule-line"></div>
+          <h1 class="empire-title">The Harsh Empire</h1>
+          <p class="tagline">Where Finance Meets Technology</p>
+          <div class="dot-row">
+            <span class="dot"></span>
+            <p class="sub-tagline">
+              <span class="word-pill">Design</span>
+              <span class="sep-dot"></span>
+              <span class="word-pill">Develop</span>
+              <span class="sep-dot"></span>
+              <span class="word-pill">Deliver</span>
+            </p>
+            <span class="dot"></span>
+          </div>
+          <div class="rule-line rule-bottom"></div>
+        </div>
+
+        <!-- RIGHT: founder image -->
+        <div class="hero-founder">
+          <div class="founder-img-wrap">
+            <img src="ChatGPT_Image_Jun_28__2026__02_13_23_PM.png" alt="Harsh — Founder of The Harsh Empire" class="founder-img" />
+          </div>
+        </div>
+      </div>
+
+      <!-- EMPIRE MAP IMAGE -->
+      <div class="map-container">
+        <p class="map-hint">
+          <span class="map-hint-dot"></span>
+          Choose any building you want to explore
+          <span class="map-hint-dot"></span>
+        </p>
+        <div class="map-stage">
+          <img src="empire.png" alt="The Harsh Empire — Financial Universe Map" class="empire-map" />
+
+          <button type="button" class="map-hotspot" style="--hx:28%; --hy:33%;" data-target="https://equity-markets.vercel.app/" aria-label="Explore Global Equity Markets">
+            <span class="hotspot-pulse"></span>
+            <span class="hotspot-btn"><span class="hotspot-dot"></span>Explore</span>
+          </button>
+
+          <button type="button" class="map-hotspot" style="--hx:73%; --hy:26%;" data-target="https://mf-scree-ner.vercel.app/" aria-label="Explore Mutual Funds">
+            <span class="hotspot-pulse"></span>
+            <span class="hotspot-btn"><span class="hotspot-dot"></span>Explore</span>
+          </button>
+
+          <button type="button" class="map-hotspot" style="--hx:69%; --hy:60%;" data-target="https://bond-screener1.vercel.app/" aria-label="Explore Bonds">
+            <span class="hotspot-pulse"></span>
+            <span class="hotspot-btn"><span class="hotspot-dot"></span>Explore</span>
+          </button>
+
+          <button type="button" class="map-hotspot" style="--hx:90%; --hy:68%;" data-target="https://insurance-alocator.vercel.app/" aria-label="Explore Insurance">
+            <span class="hotspot-pulse"></span>
+            <span class="hotspot-btn"><span class="hotspot-dot"></span>Explore</span>
+          </button>
+
+          <button type="button" class="map-hotspot" style="--hx:14%; --hy:60%;" data-target="https://commodities-rho.vercel.app/" aria-label="Explore Commodities">
+            <span class="hotspot-pulse"></span>
+            <span class="hotspot-btn"><span class="hotspot-dot"></span>Explore</span>
+          </button>
+
+          <button type="button" class="map-hotspot" style="--hx:80%; --hy:50%;" data-target="https://future-and-options.vercel.app/" aria-label="Explore F&amp;O Trading Desk">
+            <span class="hotspot-pulse"></span>
+            <span class="hotspot-btn"><span class="hotspot-dot"></span>Explore</span>
+          </button>
+
+          <button type="button" class="map-hotspot" style="--hx:92%; --hy:22%;" data-target="https://ipo-virid.vercel.app/" aria-label="Explore IPO">
+            <span class="hotspot-pulse"></span>
+            <span class="hotspot-btn"><span class="hotspot-dot"></span>Explore</span>
+          </button>
+        </div>
+        <div class="map-caption">The Harsh Empire Universe — Explore Every Domain</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section class="about">
+    <div class="about-inner">
+      <span class="eyebrow eyebrow-gold">Our Philosophy</span>
+      <h2 class="about-title">Finance is not complicated.<br/>It's just misunderstood.</h2>
+      <p class="about-body">
+        The Harsh Empire was built on a single belief: that powerful financial knowledge should be accessible to everyone — not just those in suits. We translate complex markets into clear, actionable insight. Whether you're navigating your first SIP or structuring a derivatives play, you belong here.
+      </p>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO SPLIT STUDIO SECTION -->
+  <section class="allocation-studio-section" id="portfolioStudio">
+    <div class="allocation-studio" aria-labelledby="allocationTitle">
+      <div class="allocation-heading">
+        <p class="eyebrow eyebrow-gold">Portfolio Split Studio</p>
+        <h2 id="allocationTitle" class="allocation-title">Find your financial product mix.</h2>
+      </div>
+
+      <div class="allocation-grid">
+        <form class="allocation-form" id="allocationForm">
+          <div class="portfolio-app-preview">
+            <img src="portfolio-app-screenshot.png" alt="Portfolio App Preview – My Investments Overview" class="portfolio-app-img" />
+          </div>
+          <table class="criteria-table">
+            <tbody>
+              <tr>
+                <th scope="row"><label for="riskAppetite">Risk Appetite</label></th>
+                <td>
+                  <select id="riskAppetite">
+                    <option>Low Risk</option>
+                    <option selected>Moderate Risk</option>
+                    <option>High Risk</option>
+                  </select>
+                </td>
+              </tr>
+              <tr>
+                <th scope="row"><label for="investmentExperience">Investment Experience</label></th>
+                <td>
+                  <select id="investmentExperience">
+                    <option selected>Beginner</option>
+                    <option>Intermediate</option>
+                    <option>Advanced</option>
+                  </select>
+                </td>
+              </tr>
+              <tr>
+                <th scope="row"><label for="investmentHorizon">Investment Horizon</label></th>
+                <td>
+                  <select id="investmentHorizon">
+                    <option>&lt; 1 Year</option>
+                    <option>1–3 Years</option>
+                    <option>3–5 Years</option>
+                    <option selected>5+ Years</option>
+                  </select>
+                </td>
+              </tr>
+              <tr>
+                <th scope="row"><label for="financialGoal">Primary Financial Goal</label></th>
+                <td>
+                  <select id="financialGoal">
+                    <option selected>Wealth Creation</option>
+                    <option>Retirement</option>
+                    <option>Child Education</option>
+                    <option>Home Purchase</option>
+                    <option>Passive Income</option>
+                    <option>Capital Preservation</option>
+                    <option>Trading Income</option>
+                  </select>
+                </td>
+              </tr>
+              <tr>
+                <th scope="row"><label for="monthlySurplus">Monthly Investable Surplus</label></th>
+                <td>
+                  <select id="monthlySurplus">
+                    <option>Below ₹5,000</option>
+                    <option selected>₹5,000–₹25,000</option>
+                    <option>₹25,000–₹1 Lakh</option>
+                    <option>₹1 Lakh+</option>
+                  </select>
+                </td>
+              </tr>
+              <tr>
+                <th scope="row"><label for="incomeStability">Income Stability</label></th>
+                <td>
+                  <select id="incomeStability">
+                    <option selected>Salaried</option>
+                    <option>Self-employed</option>
+                    <option>Business Owner</option>
+                    <option>Freelancer</option>
+                  </select>
+                </td>
+              </tr>
+              <tr>
+                <th scope="row"><label for="protectionRequirement">Protection Requirement</label></th>
+                <td>
+                  <select id="protectionRequirement">
+                    <option selected>High</option>
+                    <option>Medium</option>
+                    <option>Low</option>
+                  </select>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </form>
+
+        <article class="allocation-result" aria-live="polite">
+          <p class="pie-hint">Hover over each section</p>
+          <div class="allocation-pie-wrap">
+            <div class="allocation-pie" id="allocationPie" role="img" aria-label="Recommended product allocation pie chart"></div>
+          </div>
+          <table class="allocation-split-table" aria-label="Recommended percentage split">
+            <thead>
+              <tr>
+                <th scope="col">Entity</th>
+                <th scope="col">Split</th>
+              </tr>
+            </thead>
+            <tbody id="allocationLegend"></tbody>
+          </table>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- DOMAINS SECTION -->
+  <section class="domains">
+    <div class="section-header">
+      <span class="eyebrow">What We Cover</span>
+      <h2 class="section-title">Domains of the Empire</h2>
+      <p class="domains-subtitle">Choose in which universe you want to enter</p>
+    </div>
+    <div class="domains-grid">
+      <div class="domain-card domain-card-link" data-target="https://equity-markets.vercel.app/" tabindex="0" role="link" aria-label="Explore Global Equity Markets">
+        <div class="domain-icon">📈</div>
+        <h3>Global Equity Markets</h3>
+        <p>Deep dives into stock markets, equity analysis, and global financial trends.</p>
+        <span class="domain-cta">Explore →</span>
+      </div>
+      <div class="domain-card domain-card-link" data-target="https://ipo-virid.vercel.app/" tabindex="0" role="link" aria-label="Explore IPO Ascension Tower">
+        <div class="domain-icon">🚀</div>
+        <h3>IPO Ascension Tower</h3>
+        <p>Tracking IPOs, GMP, listings, and unlocking initial public offering insights.</p>
+        <span class="domain-cta">Explore →</span>
+      </div>
+      <div class="domain-card domain-card-link" data-target="https://future-and-options.vercel.app/" tabindex="0" role="link" aria-label="Explore F&amp;O Trading Desk">
+        <div class="domain-icon">📊</div>
+        <h3>F&amp;O Trading Desk</h3>
+        <p>Futures &amp; Options strategies, derivatives analysis, and trading frameworks.</p>
+        <span class="domain-cta">Explore →</span>
+      </div>
+      <div class="domain-card domain-card-link" data-target="https://mf-scree-ner.vercel.app/" tabindex="0" role="link" aria-label="Explore Mutual Funds">
+        <div class="domain-icon">🏦</div>
+        <h3>Mutual Funds</h3>
+        <p>Curated fund research, portfolio strategies, and long-term wealth building.</p>
+        <span class="domain-cta">Explore →</span>
+      </div>
+      <div class="domain-card domain-card-link" data-target="https://insurance-alocator.vercel.app/" tabindex="0" role="link" aria-label="Explore Insurance">
+        <div class="domain-icon">🛡️</div>
+        <h3>Insurance</h3>
+        <p>Decoding policies, comparing plans, and protecting what matters most.</p>
+        <span class="domain-cta">Explore →</span>
+      </div>
+      <div class="domain-card domain-card-link" data-target="https://commodities-rho.vercel.app/" tabindex="0" role="link" aria-label="Explore Commodities Hub">
+        <div class="domain-icon">📦</div>
+        <h3>Commodities Hub</h3>
+        <p>Gold, oil, grain, and global commodities tracked and contextualized.</p>
+        <span class="domain-cta">Explore →</span>
+      </div>
+      <div class="domain-card domain-card-link" data-target="https://bond-screener1.vercel.app/" tabindex="0" role="link" aria-label="Explore Bonds">
+        <div class="domain-icon">🔗</div>
+        <h3>Bonds</h3>
+        <p>Fixed income instruments, government bonds, and yield curve analysis.</p>
+        <span class="domain-cta">Explore →</span>
+      </div>
+      <div class="domain-card domain-card-coming">
+        <div class="domain-icon">💳</div>
+        <h3>MTF</h3>
+        <p>Margin Trade Financing — leverage, risks, and optimized borrowing strategies.</p>
+        <span class="domain-cta coming">Coming Soon</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-rule"></div>
+      <p class="footer-brand">The Harsh Empire</p>
+      <p class="footer-tagline">Where Finance Meets Technology</p>
+      <p class="footer-copy">© 2025 The Harsh Empire. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="allocation.js"></script>
+</body>
+</html>
